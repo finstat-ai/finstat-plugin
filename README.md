@@ -57,4 +57,5 @@ FinStat's reports aren't tax, legal or audit advice. Review them before you rely
 
 [Documentation](https://finstat.ai/docs) · support@finstat.ai
 
-The plugin files are under the [MIT license](LICENSE). The FinStat service has its own terms.
+The plugin files are under the [MIT license](LICENSE). The license doesn't cover the FinStat name or logo,
+which belong to FINSTAT INC. The FinStat service has its own [terms](https://finstat.ai/terms).
