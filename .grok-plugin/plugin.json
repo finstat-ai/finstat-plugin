@@ -1,0 +1,20 @@
+{
+  "name": "finstat",
+  "version": "1.0.0",
+  "description": "FinStat is an accounting engine your AI runs for you. It turns bank statements, bills, invoices and ledger exports into reconciled double-entry books and reports, with each entry traced to its source. Sign in with your FinStat account on first connect.",
+  "author": {
+    "name": "FINSTAT INC.",
+    "email": "support@finstat.ai",
+    "url": "https://finstat.ai"
+  },
+  "homepage": "https://finstat.ai/docs",
+  "license": "MIT",
+  "keywords": [
+    "finstat",
+    "finstat.ai",
+    "finstat mcp",
+    "finstat accounting"
+  ],
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/finstat-ai/finstat-plugin"
+}

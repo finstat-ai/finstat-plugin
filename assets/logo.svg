@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FinStat">
+  <!-- The icon on its own navy tile, for places that cannot follow light and dark mode (PNG and ICO tab icons, phone
+       home screens, app listings). Same f and dot as finstat-logo-on-dark.svg, nothing redrawn. -->
+  <rect width="512" height="512" rx="0" fill="#0B1F3A"/>
+  <g transform="translate(129.0 417.0) scale(0.46)">
+    <path fill="#ffffff" d="M1 -417H90V0H199V-417H336V-512H197V-555C197 -590 212 -605 247 -605H336V-700H233C134 -700 90 -652 90 -560V-512H1Z"/>
+    <circle fill="#62e6a7" cx="474" cy="-78" r="78"/>
+  </g>
+</svg>

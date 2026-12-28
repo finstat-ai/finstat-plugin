@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "finstat": {
+      "type": "http",
+      "url": "https://mcp.finstat.ai/mcp"
+    }
+  }
+}
